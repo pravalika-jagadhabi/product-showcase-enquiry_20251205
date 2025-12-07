@@ -1,0 +1,1 @@
+Backend: run `npm install && npm run seed && npm start`. Serves API on port 3001.

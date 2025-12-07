@@ -1,0 +1,6 @@
+2025-12-05T10:00:00Z init: project scaffold
+2025-12-05T10:10:00Z feat: backend express server and products endpoints
+2025-12-05T10:25:00Z feat: seed script and sqlite integration
+2025-12-05T10:40:00Z feat: frontend react app with product list and details
+2025-12-05T10:55:00Z feat: enquiry form + backend endpoint
+2025-12-05T11:05:00Z docs: README, schema.sql, seed.sql, writeup

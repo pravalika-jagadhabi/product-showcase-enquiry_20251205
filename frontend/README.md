@@ -1,0 +1,1 @@
+Frontend: run `npm install && npm start`. App starts on port 3000 and proxies to backend.
